@@ -1,0 +1,18 @@
+DATALENS - DATA ANALYSIS REPORT
+===================================
+
+Column analyzed: Programming
+Date: 2026-12-10 23:59
+
+STATISTICAL RESULTS
+-------------------------
+Number of values: 10
+Mean: 15.10
+Median: 15.50
+Minimum: 11.00
+Maximum: 19.00
+Range: 8.00
+Variance: 6.09
+Standard deviation: 2.47
+
+Generated with DataLens
